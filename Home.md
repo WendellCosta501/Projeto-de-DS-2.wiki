@@ -1,1 +1,1 @@
-Welcome to the Projeto-de-DS-2 wiki!
+Bem-vindo. Aqui colocaremos cada TG do Projeto de DS 2.
