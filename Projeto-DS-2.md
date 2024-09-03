@@ -1,2 +1,1 @@
-Bem-vindo
-Coloque os arquivos aqui
+Bem-vindo. Coloque os arquivos aqui
