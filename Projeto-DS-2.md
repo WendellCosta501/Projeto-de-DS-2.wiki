@@ -1,1 +1,0 @@
-Bem-vindo. Aqui colocaremos cada TG do Projeto de DS 2.
