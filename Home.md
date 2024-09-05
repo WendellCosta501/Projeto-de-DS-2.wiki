@@ -1,1 +1,1 @@
-Bem-vindo. Aqui colocaremos cada TG do Projeto de DS 2.
+Bem-vindo. Neste Wiki colocaremos cada TG do Projeto de DS 2.
