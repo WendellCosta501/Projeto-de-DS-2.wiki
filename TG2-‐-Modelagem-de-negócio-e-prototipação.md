@@ -37,13 +37,13 @@
 
 ## Elementos:
 
-*Campos para "Nome completo", "Peso", "Altura", "Idade" e "Nome de usuário".
+* Campos para "Nome completo", "Peso", "Altura", "Idade" e "Nome de usuário".
 
-*Botão "Entrar".
+* Botão "Entrar".
 
-*Link para "Já tem uma conta? Login".
+* Link para "Já tem uma conta? Login".
 
-*Objetivo: Coletar as informações básicas do usuário para criar uma conta no aplicativo.
+* Objetivo: Coletar as informações básicas do usuário para criar uma conta no aplicativo.
 
 ## Tela 3: Dashboard (Início)
 
@@ -70,11 +70,11 @@
 
 ## Elementos:
 
-*Texto explicativo sobre o plano alimentar e seus benefícios.
+* Texto explicativo sobre o plano alimentar e seus benefícios.
 
-*Detalhes sobre as refeições e as calorias.
+* Detalhes sobre as refeições e as calorias.
 
-*Objetivo: Exibir o plano alimentar do usuário com opções de controle e modificação.
+* Objetivo: Exibir o plano alimentar do usuário com opções de controle e modificação.
 
 
 ## Link para o prototipo no figma:
