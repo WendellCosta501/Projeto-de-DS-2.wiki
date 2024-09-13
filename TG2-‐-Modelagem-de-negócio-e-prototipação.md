@@ -14,6 +14,11 @@
 
 * Exceto as classes "EsportePraticado" e "RotinaDeTreino", todas as outras classes e seus relacionamentos, descrições de relacionamentos e cardinalidades foram feitos com base nos casos de uso. 
 
+#
+#
+
+# Prototipação
+
 ![Imagem do WhatsApp de 2024-09-12 à(s) 22 44 58_9b25f77d](https://github.com/user-attachments/assets/099daa54-5f1c-4e41-95b5-cc9ddfa5be74)
 
 ## Tela 1: Login
