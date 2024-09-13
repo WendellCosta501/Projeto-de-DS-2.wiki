@@ -19,9 +19,11 @@
 
 # Prototipação
 
-![Imagem do WhatsApp de 2024-09-12 à(s) 22 44 58_9b25f77d](https://github.com/user-attachments/assets/099daa54-5f1c-4e41-95b5-cc9ddfa5be74)
+![DS](https://github.com/user-attachments/assets/f79c5787-832a-46c4-9d67-8dfc33e4e824)
 
 ## Tela 1: Login
+
+![login](https://github.com/user-attachments/assets/7a6922f0-3447-41c5-aab8-1a87ad7b0f52)
 
 ## Elementos:
 
@@ -33,7 +35,10 @@
 
 * Link para "Não tem conta? Cadastre-se".
 * Objetivo: Permitir que o usuário faça login no aplicativo.
+
 ## Tela 2: Cadastro
+
+![cadastro](https://github.com/user-attachments/assets/b2c102b2-4405-49c3-94a5-f9a7e2b99ccb)
 
 ## Elementos:
 
@@ -47,6 +52,8 @@
 
 ## Tela 3: Dashboard (Início)
 
+![principal](https://github.com/user-attachments/assets/27bf0aad-3a97-4f42-aeb9-4bc8d358fffc)
+
 ## Elementos:
 
 * Nome do usuário no topo.
@@ -56,6 +63,9 @@
 * Objetivo: Fornecer uma visão geral das opções do app e facilitar a navegação para funções específicas.
 
 # Tela 4: Agendamento com Nutricionista
+
+![agendamento](https://github.com/user-attachments/assets/aa852825-f585-460f-9d35-d0347764cedd)
+
 # Elementos:
 
 * Texto explicativo sobre a importância do agendamento.
@@ -67,6 +77,8 @@
 * Objetivo: Permitir que o usuário agende ou remarque consultas com um nutricionista.
 
 ## Tela 5: Plano Alimentar
+
+![Plano](https://github.com/user-attachments/assets/b500545d-d5d6-4230-9f86-68ddd0390831)
 
 ## Elementos:
 
