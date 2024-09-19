@@ -53,5 +53,6 @@ Em caso de falha de conexão com serviços externos, o sistema deve funcionar of
 
 Planos alimentares devem ser gerados em menos de 5 segundos, e consultas e ajustes devem ser confirmados em menos de 1 minuto na maioria dos casos.
 
+#  Regras de negócio
 
-
+![image](https://github.com/user-attachments/assets/cea25df2-ab7b-439b-9869-769809bb0701)
