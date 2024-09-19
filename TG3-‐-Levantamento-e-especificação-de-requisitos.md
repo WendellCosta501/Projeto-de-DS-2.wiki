@@ -1,6 +1,6 @@
 # Histórico de Revisões
 
-![image](https://github.com/user-attachments/assets/ba8d1ef1-f65c-4ae0-8d63-dc41150b3d6f)
+![image](https://github.com/user-attachments/assets/ecf9a703-17a4-4f52-b040-1f803f17b003)
 
 # Introdução
 
@@ -55,4 +55,4 @@ Planos alimentares devem ser gerados em menos de 5 segundos, e consultas e ajust
 
 #  Regras de negócio
 
-![image](https://github.com/user-attachments/assets/cea25df2-ab7b-439b-9869-769809bb0701)
+![image](https://github.com/user-attachments/assets/8e5fd57e-77d1-47f1-9103-2d0851d912b2)
