@@ -4,7 +4,7 @@ Este documento será usado para elaborar uma visão de alto nível do sistema do
 
 ## 1.1 Diagrama de componentes.
 
-![image](https://github.com/user-attachments/assets/14709980-d192-49cc-8b41-297dbd6c32f8)
+![image](https://github.com/user-attachments/assets/bbdbebdb-0503-40ff-bbf6-f8d0de3a17a2)
 
 
 ## 2. Descrição do motivo de um componente estar conectado a outro.
